@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cmd /c \"dir C:\\\\Users\\\\yc\\\\projects\\\\buy_at_board\" 2>&1)",
+      "Bash(find C:Usersycprojectsbuy_at_board -type f -name *.py -o -name *.md -o -name *.txt -o -name *.rst)",
+      "WebSearch",
+      "WebFetch(domain:www.zhihu.com)",
+      "WebFetch(domain:www.55188.com)",
+      "WebFetch(domain:baike.baidu.com)",
+      "WebFetch(domain:docs.static.szse.cn)",
+      "WebFetch(domain:docs.thinktrader.net)",
+      "WebFetch(domain:www.snailtoday.com)",
+      "WebFetch(domain:dict.thinktrader.net)",
+      "WebFetch(domain:qmt.ptradeapi.com)",
+      "WebFetch(domain:emcreative.eastmoney.com)",
+      "WebFetch(domain:finance.sina.com.cn)",
+      "Bash(chmod:*)",
+      "Bash(python:*)",
+      "Bash(ls -la *.log)",
+      "Bash(dir:*)",
+      "Bash(cmd //c dir)",
+      "Bash(start cmd:*)",
+      "Bash(tasklist)",
+      "Bash(findstr limit_up_chase_strategy)",
+      "Bash(findstr python:*)",
+      "Bash(find qmt_strategy_logs/ -name *.log -type f -exec tail -100 {})",
+      "Bash(2)",
+      "Bash(python3:*)",
+      "Bash(git init:*)",
+      "Bash(git config:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
